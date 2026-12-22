@@ -1,0 +1,395 @@
+{
+  "exportFormatVersion": 2,
+  "exportTime": "2026-12-22 21:47:00",
+  "containerVersion": {
+    "path": "accounts/6440014952/containers/329141001/versions/0",
+    "accountId": "6440014952",
+    "containerId": "329141001",
+    "containerVersionId": "0",
+    "container": {
+      "path": "accounts/6440014952/containers/329141001",
+      "accountId": "6440014952",
+      "containerId": "329141001",
+      "name": "www.thrivvrs.com",
+      "publicId": "GTM-NLVNCPS8",
+      "usageContext": ["WEB"]
+    },
+    "builtInVariable": [
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "type": "EVENT",
+        "name": "Event"
+      }
+    ],
+    "tag": [
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "tagId": "1",
+        "name": "GA4 - Google Tag (G-8GWD2YMS8Z)",
+        "type": "googtag",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "tagId",
+            "value": "G-8GWD2YMS8Z"
+          }
+        ],
+        "firingTriggerId": ["2147479553"],
+        "tagFiringOption": "ONCE_PER_EVENT"
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "tagId": "2",
+        "name": "GA4 Event - Free Resource Download",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "G-8GWD2YMS8Z"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "free_resource_download"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "resource_title" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - resource_title}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "access_tier" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - access_tier}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "source_location" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - source_location}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "file_url" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - file_url}}" }
+                ]
+              }
+            ]
+          }
+        ],
+        "firingTriggerId": ["101"],
+        "tagFiringOption": "ONCE_PER_EVENT"
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "tagId": "3",
+        "name": "GA4 Event - Paid Resource Click",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "G-8GWD2YMS8Z"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "paid_resource_click"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "resource_title" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - resource_title}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "access_tier" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - access_tier}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "source_location" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - source_location}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "link_url" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - link_url}}" }
+                ]
+              }
+            ]
+          }
+        ],
+        "firingTriggerId": ["102"],
+        "tagFiringOption": "ONCE_PER_EVENT"
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "tagId": "4",
+        "name": "GA4 Event - Free Resource Click",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "G-8GWD2YMS8Z"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "free_resource_click"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "resource_title" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - resource_title}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "access_tier" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - access_tier}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "source_location" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - source_location}}" }
+                ]
+              }
+            ]
+          }
+        ],
+        "firingTriggerId": ["103"],
+        "tagFiringOption": "ONCE_PER_EVENT"
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "tagId": "5",
+        "name": "GA4 Event - Generate Lead",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "G-8GWD2YMS8Z"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "generate_lead"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "form_type" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - form_type}}" }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  { "type": "TEMPLATE", "key": "parameter", "value": "event_label" },
+                  { "type": "TEMPLATE", "key": "parameterValue", "value": "{{dlv - event_label}}" }
+                ]
+              }
+            ]
+          }
+        ],
+        "firingTriggerId": ["104"],
+        "tagFiringOption": "ONCE_PER_EVENT"
+      }
+    ],
+    "trigger": [
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "triggerId": "101",
+        "name": "CE - free_resource_download",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
+              { "type": "TEMPLATE", "key": "arg1", "value": "free_resource_download" }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "triggerId": "102",
+        "name": "CE - paid_resource_click",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
+              { "type": "TEMPLATE", "key": "arg1", "value": "paid_resource_click" }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "triggerId": "103",
+        "name": "CE - free_resource_click",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
+              { "type": "TEMPLATE", "key": "arg1", "value": "free_resource_click" }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "triggerId": "104",
+        "name": "CE - generate_lead",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
+              { "type": "TEMPLATE", "key": "arg1", "value": "generate_lead" }
+            ]
+          }
+        ]
+      }
+    ],
+    "variable": [
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "201",
+        "name": "dlv - resource_title",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "resource_title" }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "202",
+        "name": "dlv - access_tier",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "access_tier" }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "203",
+        "name": "dlv - source_location",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "source_location" }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "204",
+        "name": "dlv - link_url",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "link_url" }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "205",
+        "name": "dlv - file_url",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "file_url" }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "206",
+        "name": "dlv - form_type",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "form_type" }
+        ]
+      },
+      {
+        "accountId": "6440014952",
+        "containerId": "329141001",
+        "variableId": "207",
+        "name": "dlv - event_label",
+        "type": "v",
+        "parameter": [
+          { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
+          { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
+          { "type": "TEMPLATE", "key": "name", "value": "event_label" }
+        ]
+      }
+    ]
+  }
+}

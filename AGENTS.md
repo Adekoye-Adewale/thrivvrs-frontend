@@ -1,3 +1,25 @@
+# Project Agent Instructions
+
+## Core Engineering Rules
+- **NEVER use `useEffect`** (or `React.useEffect`) anywhere in the codebase:
+  - Derive state directly during render or reset component state with a `key` prop instead of syncing state in effects.
+  - Use `useSyncExternalStore` for subscribing to external stores or browser APIs.
+  - Use React 19 ref callbacks with cleanup functions or standard JSX event handlers for DOM lifecycles and listeners.
+  - Trigger side effects (mutations, navigation, notifications) directly inside event handlers.
+- **Write reusable code only**:
+  - Extract shared UI primitives (typography, buttons/CTAs, cards, section wrappers) into `components/common/` using `class-variance-authority` (`cva`) and `cn` from `@/lib/utils`.
+  - Keep section components prop-driven and typed so they can be reused across multiple pages without duplicating markup or styles.
+  - Avoid one-off hardcoded styling or duplicated logic; use shared CSS theme tokens defined in `app/globals.css`.
+- **Use Tailwind CSS v4 canonical classes**:
+  - Never use arbitrary bracket values when a canonical Tailwind v4 utility exists (e.g. write `border-15` instead of `border-[15px]`, `max-w-350` instead of `max-w-[1400px]`, `rounded-md` / `rounded-lg` instead of arbitrary pixel radii where equivalent).
+- **Stick to the present codebase pattern**:
+  - Organize route files under `app/(group)/<slug>/page.tsx` using the existing route groups: `(marketing)`, `(programs)`, `(resources)`, and `(legal)`.
+  - Keep `page.tsx` thin: export `metadata` and render the corresponding page composition component from `components/pages/<page>Components/index.tsx`.
+  - Store page copy and navigation items in `constant/` (`constant/pageCopies.ts`, `constant/siteMenu.ts`) rather than hardcoding strings in components.
+  - Use typography components (`H1`–`H4`, `P`) from `@/components/common/typography` and shared UI components from `@/components/common/` or `@/components/ui/`.
+  - Build all forms with `react-hook-form` + `zod` (`@hookform/resolvers/zod`) and place them in `components/forms/` (with shared schemas in `components/forms/schemas.ts` and barrel exports in `components/forms/index.ts`).
+  - Default to React Server Components; add `"use client"` only when interactive state, event handlers, or client-side animations (`framer-motion`) are required.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
